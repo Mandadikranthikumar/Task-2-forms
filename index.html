@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>login form</title>
+    <link rel="Stylesheet" href="styles.css">
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  </head>
+  <body>
+     <section id="login" style="background-image:url(https://static.vecteezy.com/system/resources/previews/022/123/337/original/user-icon-profile-icon-account-icon-login-sign-line-vector.jpg)">
+    <div class="container" >
+    <h1>Login</h1>
+    <label>Email</label>
+    <div class="input-box">
+      <i class="fa-solid fa-envelope left-icon"></i>
+    <input type="text" id="loginEmail" placeholder="enter your email Id" required>
+    </div>
+    <label>Password</label>
+    <div class="input-box">
+      <i class="fa-solid fa-lock left-icon"></i>
+    <input type="password" id="loginPassword" placeholder="enter your password" required>
+     <i class="fa-solid fa-eye right-icon"  onclick="togglePassword('loginPassword', this)"></i>
+     </div>
+    <button onclick="loginUser()">Login</button>
+    <p>Don't have account ?</p>
+    <a href="register.html">Register here</a>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
